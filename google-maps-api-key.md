@@ -24,8 +24,6 @@ Replace your key in here, as shown.
     // Change this GoogleApiKey for your web site
     // read instructions here: https://github.com/2sic/2sxc-content-bootstrap3/wiki/google-maps-api-key
     var googleApiKey = "your-new-API-key-here";
-
-
 ```
 
 That`s it!
