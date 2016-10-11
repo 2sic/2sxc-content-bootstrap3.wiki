@@ -4,23 +4,33 @@ This _Content_ package include a few templates which show Google Maps. Since 201
 
 ## How To Replace the Key
 
-First of all, you must get an API key for your site. This is annoying, but there is no real way around it. Here are [Googles instructions for getting a key](https://developers.google.com/maps/documentation/javascript/get-api-key). 
+First of all, you must get an API key for your site. This is annoying, but there is no real way around it. You can [get it here](https://console.developers.google.com/apis/) or read the [Googles instructions for getting a key](https://developers.google.com/maps/documentation/javascript/get-api-key). 
 
 Then, you must replace the test-key in the included JavaScript file with your key. 
 
-Open the `[your portal root]/2sxc/Content/dist/...`, the file begins with this code:
+Open the `[your portal root]/2sxc/Content/dist/google-maps.js`, the file begins with this code:
 
 ```javascript
-code
+(function ($) {
+    // Change this GoogleApiKey for your web site
+    // read instructions here: https://github.com/2sic/2sxc-content-bootstrap3/wiki/google-maps-api-key
+    var googleApiKey = "AIzaSyAUbRHtu3k_fg3jDGk_qAatE5jA4bC_ndE";
 ```
 
 Replace your key in here, as shown. 
 
 ```javascript
-code
+(function ($) {
+    // Change this GoogleApiKey for your web site
+    // read instructions here: https://github.com/2sic/2sxc-content-bootstrap3/wiki/google-maps-api-key
+    var googleApiKey = "your-new-API-key-here";
+
+
 ```
 
 That`s it!
 
 ## Consequences of _not_ replacing the key
-You may be tempted to just disable the warning we added to the JS, so that the warning is gone and the map still works. This will work for a short time, but will fail soon afterwards, when your site is live. The reason is that if a few people start doing this, then the key we included will have 
+You may be tempted to just disable the warning we added to the JS, so that the warning is gone and the map still works. This will work for a short time, but will *randomly fail some time in the future*, when your site is live. 
+
+Why will it fail randomly? Because the included key can only generate a few thousand maps per day - and if people start using it in production, then every day after a few thousand maps it will fail. This will feel very random. 
