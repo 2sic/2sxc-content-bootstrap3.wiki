@@ -34,3 +34,7 @@ That`s it!
 You may be tempted to just disable the warning we added to the JS, so that the warning is gone and the map still works. This will work for a short time, but will *randomly fail some time in the future*, when your site is live. 
 
 Why will it fail randomly? Because the included key can only generate a few thousand maps per day - and if people start using it in production, then every day after a few thousand maps it will fail. This will feel very random. 
+
+
+## Advanced Options if You are Using Gulp
+In case you are using gulp or SASS, you may want to re-run gulp and possibly minify/uglify the js file. At the moment we didn't do it, because it was important that people could change the API key without learning npm/gulp etc. If you do run gulp, then you should remember to also replace the API-key in the `/src/` folder. 
