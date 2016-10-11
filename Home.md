@@ -4,4 +4,4 @@ The 2sxc-Content-Bootstrap3 are content-templates for 2sxc, optimized for Bootst
 
 There's not much to wiki here, except:
 
-[Google Maps API Key Instructions](google-maps-api-key-instructions)
+[Google Maps API Key Instructions](google-maps-api-key)
