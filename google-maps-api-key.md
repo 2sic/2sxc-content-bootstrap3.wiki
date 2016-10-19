@@ -26,7 +26,7 @@ Replace your key in here, as shown.
     var googleApiKey = "your-new-API-key-here";
 ```
 
-That`s it!
+That's it!
 
 ## Consequences of _not_ replacing the key
 You may be tempted to just disable the warning we added to the JS, so that the warning is gone and the map still works. This will work for a short time, but will *randomly fail some time in the future*, when your site is live. 
