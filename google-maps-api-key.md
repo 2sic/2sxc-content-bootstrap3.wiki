@@ -29,9 +29,9 @@ Replace your key in here, as shown.
 That's it!
 
 ## Consequences of _not_ replacing the key
-You may be tempted to just disable the warning we added to the JS, so that the warning is gone and the map still works. This will work for a short time, but will *randomly fail some time in the future*, when your site is live. 
+If you only disable the warning we added to the JS, then it would work for a short time, but will *randomly fail some time in the future*, when your site is live. So don't try that. 
 
-Why will it fail randomly? Because the included key can only generate a few thousand maps per day - and if people start using it in production, then every day a few thousand maps will, work, and the rest will fail. This will feel very random, because all the maps generated on other sites will be counted too. 
+Why will it fail randomly? The included key can only generate a few thousand maps per day. If people start using it in production, then these maps will be added up. So every day a few thousand maps will work, and the rest will fail. This will feel very random, because all the maps generated on other sites are counted too. 
 
 **So you _must_ use your own maps API key**
 
