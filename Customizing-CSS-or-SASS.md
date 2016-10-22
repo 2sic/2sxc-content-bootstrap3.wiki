@@ -23,3 +23,8 @@ There is an included [gulp](http://gulpjs.com/) task which automates the SASS bu
 
 ## Optimizing your CSS Workflow
 The way we [2sic](https://www.2sic.com/) do it, is that we use a list of central variables and keep it in the skin/theme-package, which also includes the bootstrap3 SASS with everything. So we don't use the `src/variables.scss`, but instead change the `src/styles.css` to point to our current skin. 
+
+Here are some examples:
+
+1. When we build a design using our [bootstrap3 Instant! theme](https://github.com/2sic/dnn-theme-bootstrap3-instant), we point it to this [included _variables.scss](https://github.com/2sic/dnn-theme-bootstrap3-instant/blob/master/src/_variables.scss)
+2. when we build it using our [bootstrap3 Single Pager theme](https://github.com/2sic/dnn-theme-bootstrap3-single-pager) we point it to this [included _variables.scss](https://github.com/2sic/dnn-theme-bootstrap3-single-pager/blob/master/src/_variables.scss)
