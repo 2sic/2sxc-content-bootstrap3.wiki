@@ -1,6 +1,6 @@
-Welcome to the 2sxc-content-bootstrap3 wiki!
-
 The 2sxc-Content-Bootstrap3 are content-templates for 2sxc, optimized for Bootstrap. 
+
+ToDo: Gallery of what's included when the blog post is out...
 
 ## Table of Contents
 
