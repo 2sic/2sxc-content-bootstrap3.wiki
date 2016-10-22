@@ -17,9 +17,6 @@ Now you may be surprised that we added SCSS when our CSS is so trivial. The reas
 
 ## Optimizing your CSS Workflow
 
-
-## Building the SASS
-
 todo: not really documented yet, but if you've used SASS before, you won't actually need any help. 
 
 The way we (2sic) do it, is that we TODO a skin/theme bootstrap SASS with everything, and the `src/styles.css` file also uses both the default variables as well as a handful of custom variables. So we actually put the SCSS for the content-templates into the skin folder and generate everything from there. 
