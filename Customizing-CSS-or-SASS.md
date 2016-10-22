@@ -15,8 +15,11 @@ A note about the terms *SASS* and *SCSS*: by convention, these words mean the sa
 ### Why use SASS for Something so Trivial?
 Now you may be surprised that we added SCSS when our CSS is so trivial. The reason is that in the design workflow, we usually combine the skin CSS rules and the content-template CSS rules. This allows us to rebuild (compile) the CSS for both skin and content-templates based on the same variables (like the variable `$grid-gutter-width`). 
 
+## Just Rebuild your SASS
+1. Update the values in the `src/variables.scss`
+2. rebuild the SASS, put the result in `dist/styles.css`
+
+There is an included [gulp](http://gulpjs.com/) task which automates the SASS building, but if you've never used it, this may be too difficult to get started as you'll need to install a bunch of stuff first. But you can use any kind of SASS compiler you want - the simplest is probably [Koala](http://koala-app.com/)
+
 ## Optimizing your CSS Workflow
-
-todo: not really documented yet, but if you've used SASS before, you won't actually need any help. 
-
-The way we (2sic) do it, is that we TODO a skin/theme bootstrap SASS with everything, and the `src/styles.css` file also uses both the default variables as well as a handful of custom variables. So we actually put the SCSS for the content-templates into the skin folder and generate everything from there. 
+The way we [2sic](https://www.2sic.com/) do it, is that we use a list of central variables and keep it in the skin/theme-package, which also includes the bootstrap3 SASS with everything. So we don't use the `src/variables.scss`, but instead change the `src/styles.css` to point to our current skin. 
