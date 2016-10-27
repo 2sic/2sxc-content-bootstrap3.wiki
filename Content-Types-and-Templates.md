@@ -6,7 +6,7 @@ The solutions has the following content-types and templates
 
 
 ## Type: Image
-<img src="./assets/image-templates.jpg" alt="Drawing" align="right" width="400"/>(./assets/image-templates.jpg)
+[<img src="./assets/image-templates.jpg" alt="Drawing" align="right" width="400"/>](./assets/image-templates.jpg)
 
 1. Always 1 in a row
 2. Max. 2 in a row
