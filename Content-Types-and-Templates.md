@@ -10,7 +10,7 @@ The solutions has the following content-types and templates
 [<img src="./assets/image-form.jpg"/>](./assets/image-form.jpg)
 
 ### The templates
-[<img src="./assets/image-templates.jpg" align="right" width="48%"/>](./assets/image-templates.jpg)
+[<img src="./assets/image-templates.jpg" align="right" width="40%"/>](./assets/image-templates.jpg)
 
 1. Always 1 in a row
 2. Max. 2 in a row
@@ -19,3 +19,4 @@ The solutions has the following content-types and templates
 5. wide banner
 6. Wide banner, tall
 
+Note: just click on the image to the side to see it in large
