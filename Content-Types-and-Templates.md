@@ -1,0 +1,15 @@
+The solutions has the following content-types and templates
+
+## Type: Basic content
+
+1. ...
+
+
+## Type: Image
+
+1. Always 1 in a row
+2. Max. 2 in a row
+3. Max. 3 in a row
+4. Max. 4 in a row
+5. wide banner
+6. Wide banner, tall
