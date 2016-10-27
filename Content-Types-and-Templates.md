@@ -6,6 +6,7 @@ The solutions has the following content-types and templates
 
 
 ## Type: Image
+<img src="./assets/image-templates.jpg" alt="Drawing" style="width: 400px; float: right"/>
 
 1. Always 1 in a row
 2. Max. 2 in a row
