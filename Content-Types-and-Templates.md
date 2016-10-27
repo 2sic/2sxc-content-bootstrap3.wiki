@@ -1,8 +1,11 @@
 The solutions has the following content-types and templates
 
 ## Type: Basic content
+### The edit-form
+[<img src="./assets/basic-content-form.jpg"/>](./assets/basic-content-form.jpg)
 
-1. ...
+### The templates
+[<img src="./assets/basic-content-templates.jpg"/>](./assets/basic-content-templates.jpg)
 
 
 ## Type: Image
