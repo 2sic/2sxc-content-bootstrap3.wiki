@@ -1,0 +1,1 @@
+This is the entry page into the help which is linked by the content-types
