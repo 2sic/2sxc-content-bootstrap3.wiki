@@ -6,7 +6,7 @@ The solutions has the following content-types and templates
 
 
 ## Type: Image
-[<img src="./assets/image-templates.jpg" alt="Drawing" align="right" width="50%"/>](./assets/image-templates.jpg)
+[<img src="./assets/image-templates.jpg" alt="Drawing" align="right" width="48%"/>](./assets/image-templates.jpg)
 
 1. Always 1 in a row
 2. Max. 2 in a row
@@ -14,3 +14,6 @@ The solutions has the following content-types and templates
 4. Max. 4 in a row
 5. wide banner
 6. Wide banner, tall
+
+### this is the edit-form
+[<img src="./assets/image-form.jpg" alt="Drawing" width="48%"/>](./assets/image-form.jpg)
