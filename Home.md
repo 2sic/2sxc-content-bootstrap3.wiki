@@ -1,6 +1,6 @@
 The 2sxc-Content-Bootstrap3 are content-templates for 2sxc, optimized for Bootstrap. 
 
-ToDo: Gallery of what's included when the blog post is out...
+[<img src="./assets/thumbnails.jpg">](http://2sxc.org/en/blog/post/27-responsive-bootstrap3-structured-content-design-templates-for-dnn-and-2sxc)
 
 ## Table of Contents
 
